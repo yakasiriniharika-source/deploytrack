@@ -81,3 +81,8 @@ _Fill this in honestly after you use Code0. For each task write: what you asked,
 - Search is a simple case-insensitive regex, not full-text
 - Deployment/incident status is edited manually, not via CI integration
 - Client has no automated tests (covered by the manual checklist)
+## Screenshots
+<img width="1139" height="605" alt="Screenshot from 2026-12-17 14-27-31" src="https://github.com/user-attachments/assets/8a314b23-c276-4c51-bce4-892804651f57" />
+<img width="983" height="364" alt="Screenshot from 2026-12-17 14-28-58" src="https://github.com/user-attachments/assets/0126b0c6-abf2-4b68-bba4-0fc8f8689d2d" />
+
+
